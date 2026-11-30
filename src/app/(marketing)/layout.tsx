@@ -19,6 +19,7 @@ import { PageTransition } from "@/components/ui/page-transition";
 import { SmoothScrollProvider } from "@/components/ui/smooth-scroll-provider";
 import { Cursor } from "@/components/ui/cursor";
 import { GrainOverlay } from "@/components/ui/grain-overlay";
+import { AwwwardsRibbon } from "@/components/ui/awwwards-ribbon";
 
 const inter = Inter({ subsets: ["latin"] });
 
@@ -93,6 +94,7 @@ export default async function MarketingLayout({
           </Script>
           <GrainOverlay />
           <Cursor />
+          <AwwwardsRibbon />
           <SmoothScrollProvider>
               <Navbar>
                 <NavBody
